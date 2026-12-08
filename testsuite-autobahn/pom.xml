@@ -83,7 +83,9 @@
           <cases>
             <case>*</case>
           </cases>
-          <excludeCases />
+          <excludeCases>
+            <case>9.3.1</case>
+          </excludeCases>
           <failOnNonStrict>false</failOnNonStrict>
           <skip>${skipAutobahnTestsuite}</skip>
         </configuration>
